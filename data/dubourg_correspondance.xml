@@ -1079,7 +1079,7 @@
               <placeName>Valence</placeName>
             </docDate>
             <argument>
-              <p n="1" corresp="#dubourg_correspondance_l15-p1">Procédures contre les diocèses bretons qui refusent de payer les trois décimes.</p>
+              <p n="1" corresp="#dubourg_correspondance_l25-p1">Procédures contre les diocèses bretons qui refusent de payer les trois décimes.</p>
             </argument>
             <div type="tradition">
               <listWit>
@@ -1178,7 +1178,7 @@
               <placeName>Avignon</placeName>
             </docDate>
             <argument>
-              <p n="1" corresp="#dubourg_correspondance_p28-p1">Accusé de réception de leur lettre du 19 septembre concernant Chambéry.</p>
+              <p n="1" corresp="#dubourg_correspondance_l28-p1">Accusé de réception de leur lettre du 19 septembre concernant Chambéry.</p>
               <p n="2" corresp="#dubourg_correspondance_l28-p2">Inutilité de la question des bateaux évoqués dans la même lettre.</p>
             </argument>
             <div type="tradition">
@@ -2242,7 +2242,7 @@
             <div type="transcription">
               <nota type="adresse" desc="adresse au dos">À mons<hi rend="sup">r</hi> le chancelier.</nota>
               <opener><salute>Mons<hi rend="sup">r</hi> le Chancellier,</salute></opener>
-              <p xml:id="dubourg_correspondance_l61-p1" n="1">Pour ce que j’ay ordonné au s<hi rend="sup">r</hi> de La Fayette<ref type="note" n="1" xml:id="a0036" target="#n0036"/> s’en aller présentement en <placeName ref="#Piemont">Pyemont</placeName> pour mon service avec sa compaignye et qu’il sera contrainct, estant là, de faire de la despense, à ceste cause je vous prye et ordonne veoir ce qu’il luy est deu de sa pension pour l’en faire payer ou luy en faire bailler une partie en l’assignant du reste affin qu’il puisse partir pour faire sond. voyaige. Et en ce faisant, vous me ferez plaisir.</p>
+              <p xml:id="dubourg_correspondance_l61-p1" n="1">Pour ce que j’ay ordonné au s<hi rend="sup">r</hi> de La Fayette<note n="1">Il s'agit sans doute d'Antoine Motier de La Fayette (1474-1537), grand-maître de l'artillerie, qui devait mourir le 22 août 1537, plus probablement que l'un de ses deux fils Louis († v. 1579) et Jean († 1561).</note> s’en aller présentement en <placeName ref="#Piemont">Pyemont</placeName> pour mon service avec sa compaignye et qu’il sera contrainct, estant là, de faire de la despense, à ceste cause je vous prye et ordonne veoir ce qu’il luy est deu de sa pension pour l’en faire payer ou luy en faire bailler une partie en l’assignant du reste affin qu’il puisse partir pour faire sond. voyaige. Et en ce faisant, vous me ferez plaisir.</p>
               <closer><salute>Priant Dieu, Mons<hi rend="sup">r</hi> le Chancellier, qu’il vous ayt en sa saincte et digne garde.</salute>
                 <dateline>Escript à <placeName ref="#Fontainebleau">Fontainebleau</placeName>, le <hi rend="sc">v</hi><hi rend="sup">me</hi> jour de juillet mil <hi rend="sc">v<hi rend="sup">c</hi> xxxvii</hi>.</dateline>
                 <signed>Françoys.</signed>
@@ -2251,11 +2251,6 @@
               <nota type="note" desc="note dorsale d'une écriture contemporaine">Le roy pour le faict de la pension de mons<hi rend="sup">r</hi> de la Fayette.</nota>
             </div>
           </body>
-          <back>
-            <div type="note">
-              <note>Il s'agit sans doute d'Antoine Motier de La Fayette (1474-1537), grand-maître de l'artillerie, qui devait mourir le 22 août 1537, plus probablement que l'un de ses deux fils Louis († v. 1579) et Jean († 1561).</note>
-            </div>
-          </back>
         </text>
         <text xml:id="dubourg_correspondance_l62" n="62">
           <front>
